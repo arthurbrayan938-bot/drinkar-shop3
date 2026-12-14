@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Drinkar Shop</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #080008;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #160016;
+  padding: 22px;
+  text-align: center;
+  border-bottom: 2px solid #ff00b7;
+  box-shadow: 0 0 20px #ff00b7;
+}
+
+.logo {
+  font-size: 35px;
+  font-weight: bold;
+  color: #ff35c5;
+  text-shadow: 0 0 15px #ff00b7;
+}
+
+header p {
+  color: #ff9be4;
+  margin-top: 7px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 15px;
+  background: #100010;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ff35c5;
+}
+
+.banner {
+  margin: 20px;
+  padding: 35px 15px;
+  text-align: center;
+  border: 1px solid #ff00b7;
+  border-radius: 18px;
+  background: linear-gradient(135deg,#260020,#080008);
+  box-shadow: 0 0 20px #ff00b755;
+}
+
+.banner h1 {
+  color: #ff35c5;
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.banner p {
+  color: #ffc3ed;
+}
+
+h2.section-title {
+  text-align: center;
+  color: #ff35c5;
+  margin: 35px 0 20px;
+}
+
+.product {
+  background: #160016;
+  border: 1px solid #ff00b7;
+  border-radius: 20px;
+  margin: 20px auto;
+  padding: 18px;
+  width: 90%;
+  max-width: 370px;
+  text-align: center;
+  box-shadow: 0 0 18px #ff00b733;
+}
+
+.product img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  background: #260020;
+  border-radius: 12px;
+}
+
+.product h3 {
+  color: #ff52ce;
+  margin: 18px 0 8px;
+  font-size: 23px;
+}
+
+.product p {
+  color: #e8c8df;
+  margin: 8px;
+}
+
+.price {
+  font-size: 26px;
+  font-weight: bold;
+  color: #ff35c5;
+  margin: 15px !important;
+}
+
+button {
+  background: linear-gradient(90deg,#ff00a8,#b900ff);
+  color: white;
+  border: none;
+  padding: 14px 24px;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 0 15px #ff00b7;
+}
+
+button:active {
+  transform: scale(.96);
+}
+
+.info {
+  text-align: center;
+  padding: 25px;
+  color: #ffc3ed;
+  line-height: 1.8;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #160016;
+  border-top: 1px solid #ff00b7;
+  color: #ff9be4;
+  margin-top: 30px;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: #000d;
+  z-index: 10;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+}
+
+.modal-content {
+  background: #190019;
+  border: 2px solid #ff00b7;
+  border-radius: 20px;
+  box-shadow: 0 0 25px #ff00b7;
+  padding: 25px;
+  width: 100%;
+  max-width: 350px;
+  text-align: center;
+}
+
+.modal-content h2 {
+  color: #ff35c5;
+  margin-bottom: 15px;
+}
+
+.modal-content p {
+  margin: 12px 0;
+  line-height: 1.5;
+}
+
+.number {
+  background: #080008;
+  border: 1px solid #ff35c5;
+  padding: 14px;
+  border-radius: 10px;
+  margin: 15px 0;
+  font-size: 21px;
+  color: white;
+  user-select: text;
+}
+
+.close {
+  background: #333;
+  margin-top: 12px;
+  box-shadow: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">👑 DRINKAR</div>
+  <p>Sua loja virtual de estilo!</p>
+</header>
+
+<nav>
+  <a href="#inicio">Início</a>
+  <a href="#produtos">Produtos</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<section class="banner" id="inicio">
+  <h1>🔥 BEM-VINDO À DRINKAR!</h1>
+  <p>Estilo, brilho e personalidade em um só lugar.</p>
+</section>
+
+<h2 class="section-title" id="produtos">
+  ✨ NOSSO PRODUTO ✨
+</h2>
+
+<section class="product">
+  <img
+    src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=700"
+    alt="Bracelete metálico"
+  >
+
+  <h3>Bracelete de Metal</h3>
+
+  <p>Bracelete elegante para deixar seu visual ainda mais bonito.</p>
+
+  <p>✨ Cores: dourado e prata</p>
+
+  <p class="price">R$ 40,00</p>
+
+  <button onclick="comprar()">🛍️ COMPRAR AGORA</button>
+</section>
+
+<section class="info" id="contato">
+  <h2 style="color:#ff35c5">💗 DRINKAR SHOP</h2>
+  <p>Obrigado por visitar nossa loja!</p>
+  <p>Seu estilo começa aqui. 👑</p>
+</section>
+
+<footer>
+  © 2026 Drinkar Shop - Todos os direitos reservados.
+</footer>
+
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <h2>🛍️ FINALIZAR COMPRA</h2>
+
+    <p>Para continuar, salve nosso contato no celular:</p>
+
+    <div class="number" id="numero">8296677126</div>
+
+    <button onclick="copiar()">📋 COPIAR NÚMERO</button>
+
+    <p>1. Copie o número.</p>
+    <p>2. Salve nos contatos do celular.</p>
+    <p>3. Encontre o contato no WhatsApp e mande uma mensagem.</p>
+
+    <button class="close" onclick="fechar()">FECHAR</button>
+  </div>
+</div>
+
+<script>
+function comprar() {
+  document.getElementById("modal").style.display = "flex";
+}
+
+function fechar() {
+  document.getElementById("modal").style.display = "none";
+}
+
+function copiar() {
+  const numero = document.getElementById("numero").innerText;
+
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(numero)
+      .then(() => alert("Número copiado!"));
+  } else {
+    const campo = document.createElement("textarea");
+    campo.value = numero;
+    document.body.appendChild(campo);
+    campo.select();
+    document.execCommand("copy");
+    campo.remove();
+    alert("Número copiado!");
+  }
+}
+</script>
+
+</body>
+  </html>
+  
